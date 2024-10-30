@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My Topic Subtitle](#my-topic-subtitle)
+
+
 # Heading 1
 Here is my text
 | **Information type** | **Description** |
@@ -10,6 +15,3 @@ Here is my text
 
 [jordan.stanchev@jpdcu.com](mailto:jordan.stanchev@jpdocu.com)
 
-# Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My Topic Subtitle](#my-topic-subtitle)
