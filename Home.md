@@ -5,3 +5,5 @@ Here is my text
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+![An image of a bird. ](https://github.com/usmankhalid745/Jason-writing-samples-2/blob/main/Picture1.jpg)
