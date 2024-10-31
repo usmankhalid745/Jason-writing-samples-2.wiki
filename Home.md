@@ -17,6 +17,12 @@ Here is my text
 ![An image of a bird. ](https://github.com/usmankhalid745/Jason-writing-samples-2/blob/main/Picture1.jpg)
 
 <div align="left">
+      <a href="https://www.youtube.com/watch?v=C8BP8K-ZuL0">
+         <img src="https://img.youtube.com/vi/C8BP8K-ZuL0/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+<div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
